@@ -1,16 +1,45 @@
-## Hi there 👋
+# Salom, men Asilbek! 👋
 
-<!--
-**asilbek0718/asilbek0718** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Men haqimda qisqacha
+Men **Frontend dasturchiman** va hozirda asosan zamonaviy veb-texnologiyalarni o'rganish va loyihalar yaratish bilan bandman. Doimo kod yozish madaniyatimni oshirish va yangi instrumentlarni o'zlashtirishga harakat qilaman.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Texnologiyalar va Instrumentlar
+
+* **Asosiy yo'nalish:** React.js ekotizimi
+* **Frontend:** HTML5, CSS3, JavaScript (ES6+), React.js
+* **State Management:** Context API, `useReducer`, React Query
+* **Routing & API:** React Router, Axios
+* **Dizayn & Stil:** CSS Modules, Styled Components, Tailwind CSS
+* **Backend & Auth:** JWT (JSON Web Tokens), Role-based access control (RBAC)
+* **Boshqa:** Git & GitHub, Windows 11 muhiti
+
+---
+
+### 🛠 Hozirda ishlayotgan loyihalarim
+- **Blog Platformasi:** Maqolalar yozish, filtrlash va batafsil ko'rish funksiyalariga ega platforma.
+- **E-Commerce Logic:** `useReducer` yordamida savatcha (shopping cart) tizimini mukammallashtirish.
+- **Auth System:** Ro'yxatdan o'tish va login tizimlarini xavfsiz amalga oshirish.
+
+---
+
+### 📚 Qiziqishlarim
+Dasturlashdan tashqari, men **Markaziy Osiyo tarixi** bilan qiziqaman. Ayniqsa, Amir Temur va Chingizxon davrlari, shuningdek, Qarluq qabilalari va Oltin O'rda tarixini o'rganish jonu dilim. 
+
+Til masalasida esa, **O'zbek tilining** to'g'ri imlosi va tarixiy atamalarning etimologiyasi doim e'tiborim markazida.
+
+---
+
+### 📫 Men bilan bog'lanish:
+* **GitHub:** [asilbek0718](https://github.com/asilbek0718)
+* **Telegram:** [@Sizning_Usernamengiz] (o'zgartirishingiz mumkin)
+
+---
+
+### ⚡ Statistikam
+![Asilbek's GitHub stats](https://github-readme-stats.vercel.app/api?username=asilbek0718&show_icons=true&theme=radical)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=asilbek0718&layout=compact&theme=radical)
+
+---
+*Kod yozishdan to'xtamang! 😊*
