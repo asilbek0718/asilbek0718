@@ -50,7 +50,7 @@ const asilbek = {
 ## 🧰 Tools I Use
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,windows,figma,notion,postman&perline=8" />
+  <img src="https://skillicons.dev/icons?i=vscode,js,nextjs,react,github,git&perline=6" />
 </p>
 
 <p align="center">
